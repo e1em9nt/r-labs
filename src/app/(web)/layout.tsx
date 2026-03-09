@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "@/config/styles/globals.css";
+import { QueryProvider } from "@/app/shared/ui";
 
 export const metadata: Metadata = {
   title: "Homework",
@@ -14,7 +15,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        {children}
+        <QueryProvider>
+        {children} 
+        </QueryProvider>
       </body>
     </html>
   );
